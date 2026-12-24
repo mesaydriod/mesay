@@ -3,9 +3,9 @@ import { useEffect, useState } from 'react';
 
 function savedDark() {
   try {
-    return localStorage.getItem('theme') !== 'light';
+    return localStorage.getItem('theme') === 'dark';
   } catch {
-    return true;
+    return false;
   }
 }
 
